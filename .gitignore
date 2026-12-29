@@ -1,0 +1,23 @@
+# Extensionless executables
+*
+!*/
+!*.*
+
+# macOS
+.DS_Store
+
+# C++ build files
+a.out
+*.out
+*.o
+*.exe
+*.dSYM/
+build/
+
+# Local test files
+input.txt
+output.txt
+
+# Editor settings
+.vscode/
+.idea/
